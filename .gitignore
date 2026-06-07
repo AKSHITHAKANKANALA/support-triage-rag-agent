@@ -1,0 +1,28 @@
+﻿# Virtual environment
+.venv/
+venv/
+env/
+
+# FAISS index (large binary files)
+index/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets - NEVER push these
+.env
+*.env
+log.txt
+
+# Hackathon data (proprietary)
+../data/
+../support_tickets/
+data/
+support_tickets/
+
+# OS files
+.DS_Store
+Thumbs.db
